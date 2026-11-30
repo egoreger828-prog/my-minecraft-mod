@@ -1,0 +1,22 @@
+{
+  "key.categories.casinoblock": "CasinoBlock",
+  "casinoblock.title": "CASINOBLOCK",
+  "casinoblock.subtitle": "ТВОЯ СУДЬБА — ТВОЯ СТАВКА",
+  "casinoblock.win": "ТЫ ВЫИГРАЛ!",
+  "casinoblock.lose": "ТЫ ПРОИГРАЛ",
+  "casinoblock.close_warning": "Закрытие окна считается поражением!",
+  "casinoblock.play": "ИГРАТЬ",
+  "casinoblock.stats": "СТАТИСТИКА",
+  "casinoblock.back": "НАЗАД",
+  "casinoblock.block": "Блок",
+  "casinoblock.games": "Сыграно игр",
+  "casinoblock.wins": "Победы",
+  "casinoblock.losses": "Поражения",
+  "casinoblock.winrate": "Процент побед",
+  "casinoblock.game.blackjack": "БЛЭКДЖЕК",
+  "casinoblock.game.roulette": "РУССКАЯ РУЛЕТКА",
+  "casinoblock.game.wheel": "ЕВРОПЕЙСКАЯ РУЛЕТКА",
+  "casinoblock.game.dice": "КОСТИ",
+  "casinoblock.game.coin": "МОНЕТКА",
+  "casinoblock.game.slots": "ИГРОВЫЕ АВТОМАТЫ"
+}

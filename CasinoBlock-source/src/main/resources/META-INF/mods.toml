@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All Rights Reserved"
+[[mods]]
+modId="casinoblock"
+version="1.2.1"
+displayName="CasinoBlock"
+authors="Egor"
+description='''Мультяшное казино: сыграй за любой блок, а результат действует на весь мир и всех игроков.'''
+[[dependencies.casinoblock]]
+modId="forge"
+mandatory=true
+versionRange="[36.2.39,37)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.casinoblock]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5,1.17)"
+ordering="NONE"
+side="BOTH"

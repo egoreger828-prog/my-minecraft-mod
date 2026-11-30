@@ -1,0 +1,42 @@
+buildscript {
+    repositories {
+        maven { url = 'https://maven.minecraftforge.net' }
+        // Mirror Maven Central to avoid TLS/connection failures on some networks.
+        maven { url = 'https://repo.huaweicloud.com/repository/maven/' }
+        mavenCentral()
+    }
+    dependencies { classpath 'net.minecraftforge.gradle:ForgeGradle:5.1.+' }
+}
+apply plugin: 'net.minecraftforge.gradle'
+apply plugin: 'eclipse'
+apply plugin: 'maven-publish'
+
+version = '1.2.1'
+group = 'ru.egor.casinoblock'
+archivesBaseName = 'casinoblock'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(8)
+
+minecraft {
+    mappings channel: 'official', version: '1.16.5'
+    runs {
+        client { workingDirectory project.file('run'); property 'forge.logging.console.level', 'info'; mods { casinoblock { source sourceSets.main } } }
+        server { workingDirectory project.file('run'); property 'forge.logging.console.level', 'info'; mods { casinoblock { source sourceSets.main } } }
+    }
+}
+
+repositories {
+    // Mirror Maven Central; Gradle falls back to the official repository if needed.
+    maven { url = 'https://repo.huaweicloud.com/repository/maven/' }
+    mavenCentral()
+}
+dependencies { minecraft 'net.minecraftforge:forge:1.16.5-36.2.39' }
+
+jar {
+    manifest { attributes(['Specification-Title':'CasinoBlock','Specification-Vendor':'Egor','Specification-Version':'1','Implementation-Title':project.name,'Implementation-Version':project.version]) }
+}
+
+// Compile Java sources as UTF-8 so Russian text and symbols work on Windows.
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
